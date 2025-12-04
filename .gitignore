@@ -1,0 +1,11 @@
+target/
+Screenshots/
+*.log
+.idea/
+*.iml
+Reports/
+test-output/
+.classpath
+.gitignore.txt
+.project
+.settings/
